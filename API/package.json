@@ -1,0 +1,31 @@
+{
+  "name": "api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node tests/api.test.js",
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "apidoc": "apidoc -i src/ -o apidoc/",
+    "docs": "apidoc -i ./ -o ./apidoc",
+    "docs:serve": "npx http-server apidoc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "apidoc": "^1.2.0",
+    "chai": "^6.2.2",
+    "nodemon": "^3.1.14",
+    "testcafe": "^3.7.4"
+  }
+}

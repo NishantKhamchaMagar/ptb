@@ -1,0 +1,8 @@
+{
+    "name": "Student Management API",
+    "version": "1.0.0",
+    "description": "REST API for managing student records with full CRUD operations",
+    "title": "Student Management API Documentation",
+    "url": "http://localhost:30001/api",
+    "sampleURL": "http://localhost:30001/api"
+}
